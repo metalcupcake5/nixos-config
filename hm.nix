@@ -58,6 +58,7 @@
           xeyes
           slack
           kdePackages.filelight
+          inputs.grimoire-deadlock.packages.${pkgs.stdenv.hostPlatform.system}.grimoire
         ];
       };
     };
