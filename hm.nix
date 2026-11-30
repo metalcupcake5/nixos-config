@@ -52,7 +52,7 @@
           file
           slurp
           wayfreeze
-          quartoMinimal
+          #quartoMinimal
           obs-studio-plugins.wlrobs
           kdePackages.kdenlive
           xeyes
