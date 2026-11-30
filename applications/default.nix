@@ -17,5 +17,6 @@
     ./mcsr
     ./programs.nix
     ./yazi.nix
+    ./anki.nix
   ];
 }
